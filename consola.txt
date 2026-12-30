@@ -1,0 +1,40 @@
+Sesión 1. Entradas en orden
+1
+ Laptop Blanca 
+1
+celular rojo
+3
+2
+laptop blanca
+4
+laptop blanca
+3
+2
+laptop blanca
+9
+5
+
+Salida
+1. Registrar  2. Buscar  3. Mostrar  4. Entregar  5. Salir
+Elige una opción: Descripción: Registrado
+1. Registrar  2. Buscar  3. Mostrar  4. Entregar  5. Salir
+Elige una opción: Descripción: Registrado
+1. Registrar  2. Buscar  3. Mostrar  4. Entregar  5. Salir
+Elige una opción: Pendientes: [laptop blanca, celular rojo]
+1. Registrar  2. Buscar  3. Mostrar  4. Entregar  5. Salir
+Elige una opción: Descripción: Encontrado
+1. Registrar  2. Buscar  3. Mostrar  4. Entregar  5. Salir
+Elige una opción: Descripción: Entregado
+1. Registrar  2. Buscar  3. Mostrar  4. Entregar  5. Salir
+Elige una opción: Pendientes: [celular rojo]
+1. Registrar  2. Buscar  3. Mostrar  4. Entregar  5. Salir
+Elige una opción: Descripción: No encontrado
+1. Registrar  2. Buscar  3. Mostrar  4. Entregar  5. Salir
+Elige una opción: Opción inválida
+1. Registrar  2. Buscar  3. Mostrar  4. Entregar  5. Salir
+Elige una opción: 
+Sesión 2. Entradas 3 y 5
+1. Registrar  2. Buscar  3. Mostrar  4. Entregar  5. Salir
+Elige una opción: Pendientes: []
+1. Registrar  2. Buscar  3. Mostrar  4. Entregar  5. Salir
+Elige una opción: 
